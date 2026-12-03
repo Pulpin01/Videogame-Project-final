@@ -2,6 +2,10 @@
 
 An Undertale-inspired bullet-hell RPG rewritten in **C++17** using the native **Windows API** (`Win32` windowing, double-buffered `32-bit DIBSection` / `GDI` rendering, and a real-time `waveOut` chiptune synthesizer) — zero external libraries required.
 
+## Download & Play (Windows)
+
+Download **`underfall.exe`** directly from the [Latest Release](https://github.com/Pulpin01/Videogame-Project-final/releases/latest) (standalone executable — no compiler or extra DLLs required) and double-click to play!
+
 ## Features
 
 - **3 Playable Levels & Boss Guardians**
