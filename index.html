@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UNDERFALL — Undertale-Style RPG</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='%23ff1f2d' d='M2 2h4v2h4V2h4v6h-2v2h-2v2H8v2H6v-2H4v-2H2z'/></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <header id="top-bar">
+      <div class="brand">
+        <span class="soul-icon">♥</span>
+        <span class="title">UNDERFALL</span>
+        <span class="subtitle" id="area-label">LEVEL 1: WHISPERING RUINS</span>
+      </div>
+      <div class="controls-bar">
+        <button id="btn-menu" class="retro-btn" title="Gear, Items &amp; Shop (C / Tab)">[C] GEAR &amp; SHOP</button>
+        <button id="btn-mute" class="retro-btn" title="Toggle Audio (M)">[M] SOUND: ON</button>
+        <button id="btn-help" class="retro-btn" title="Show Controls">[?] HELP</button>
+      </div>
+    </header>
+
+    <main id="stage-wrap">
+      <canvas id="game-canvas" width="800" height="600" tabindex="0"></canvas>
+    </main>
+
+    <footer id="controls-hint">
+      <span><b>WASD</b> / Arrows: Move &amp; Dodge</span>
+      <span><b>E / Enter</b>: Interact &amp; Confirm</span>
+      <span><b>F</b>: Weapon Slash</span>
+      <span><b>Q</b>: Swap Weapon</span>
+      <span><b>C / Tab</b>: Gear &amp; Shop</span>
+      <span><b>X / Shift</b>: Back / Slow Soul</span>
+    </footer>
+  </div>
+
+  <div id="help-modal" class="modal hidden">
+    <div class="modal-box">
+      <h2>* HOW TO PLAY</h2>
+      <ul>
+        <li><b>WASD</b> (or Arrow Keys): Walk in the overworld, navigate battle menus, and dodge bullets with your SOUL.</li>
+        <li><b>E / Enter / Space</b>: Talk to NPCs, open chests, use SAVE Stars, confirm menu options, and stop the FIGHT bar near the center for critical damage!</li>
+        <li><b>F</b>: Swing your equipped Weapon in the overworld! Hitting an enemy starts battle with a First-Strike bonus hit!</li>
+        <li><b>Q</b>: Quickly cycle through Weapons in your inventory (even during battle!).</li>
+        <li><b>X / Shift</b>: Cancel/Back in menus, speed up dialogue, or hold while moving your SOUL for precise micro-dodging.</li>
+        <li><b>C / Tab</b>: Open Gear, Items, and the Supply/Weapon Shop in the overworld.</li>
+        <li><b>SOUL Rules</b>:
+          <ul>
+            <li><span class="c-red">RED SOUL</span>: Free 8-way WASD movement.</li>
+            <li><span class="c-blue">BLUE SOUL</span>: Gravity applies! Press <b>W</b> to jump.</li>
+            <li><span class="c-cyan">BLUE BULLETS</span>: Stand completely still to pass safely!</li>
+            <li><span class="c-orange">ORANGE BULLETS</span>: Keep moving to pass safely!</li>
+            <li><span class="c-green">GREEN BULLETS</span>: Touch to heal HP!</li>
+          </ul>
+        </li>
+        <li><b>Progression</b>: Both defeating and sparing enemies grant EXP &amp; Gold! Level up to increase Max HP, ATK, and DEF, and find better Weapons &amp; Armor in chests.</li>
+      </ul>
+      <button id="btn-close-help" class="retro-btn large">* GOT IT</button>
+    </div>
+  </div>
+
+  <script defer src="js/audio.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/sprites.js"></script>
+  <script defer src="js/battle.js"></script>
+  <script defer src="js/game.js"></script>
+</body>
+</html>
